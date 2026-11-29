@@ -1,0 +1,1723 @@
+{
+  "schema": "motif.navigation.ref-observation.v1",
+  "repository": "the-static-collective/MOTIF",
+  "observed_date": "2026-11-29",
+  "source": "authenticated branch-list connector; names only, no head SHA returned",
+  "coverage": "terminal-page",
+  "pages": [
+    {
+      "count": 100,
+      "added": 100
+    },
+    {
+      "count": 100,
+      "added": 100
+    },
+    {
+      "count": 100,
+      "added": 100
+    },
+    {
+      "count": 38,
+      "added": 38
+    },
+    {
+      "count": 0,
+      "added": 0
+    }
+  ],
+  "unique_ref_count": 338,
+  "refs": [
+    {
+      "ref": "docs/reason-spine-main-entry-001",
+      "family": "reason-spine-main-entry",
+      "commit": null
+    },
+    {
+      "ref": "experiment/adapter-invention-001-20261108",
+      "family": "adapter-invention",
+      "commit": null
+    },
+    {
+      "ref": "experiment/cartridge-ring-001-branch-constellation",
+      "family": "cartridge-ring",
+      "commit": null
+    },
+    {
+      "ref": "experiment/cartridge-ring-002-live-branch-garden",
+      "family": "cartridge-ring",
+      "commit": null
+    },
+    {
+      "ref": "experiment/cartridge-ring-003-hypergraph-affordance-router",
+      "family": "cartridge-ring",
+      "commit": null
+    },
+    {
+      "ref": "experiment/cartridge-ring-004-shared-evidence-trial",
+      "family": "cartridge-ring",
+      "commit": null
+    },
+    {
+      "ref": "experiment/cartridge-ring-005-evidence-adaptive-routing",
+      "family": "cartridge-ring",
+      "commit": null
+    },
+    {
+      "ref": "experiment/cartridge-ring-006-adversarial-ood-loop",
+      "family": "cartridge-ring",
+      "commit": null
+    },
+    {
+      "ref": "experiment/cartridge-ring-007-investigate-before-abstain",
+      "family": "cartridge-ring",
+      "commit": null
+    },
+    {
+      "ref": "experiment/cartridge-ring-008-language-algorithm-foundry",
+      "family": "cartridge-ring",
+      "commit": null
+    },
+    {
+      "ref": "experiment/cartridge-ring-009-contrastive-relational-induction",
+      "family": "cartridge-ring",
+      "commit": null
+    },
+    {
+      "ref": "experiment/cartridge-ring-010-latent-graph-grammar",
+      "family": "cartridge-ring",
+      "commit": null
+    },
+    {
+      "ref": "experiment/cartridge-ring-011-nested-voice-carrier-binder",
+      "family": "cartridge-ring",
+      "commit": null
+    },
+    {
+      "ref": "experiment/cartridge-ring-012-ambiguity-native-perspective-lattice",
+      "family": "cartridge-ring",
+      "commit": null
+    },
+    {
+      "ref": "experiment/cartridge-ring-013-value-of-next-move",
+      "family": "cartridge-ring",
+      "commit": null
+    },
+    {
+      "ref": "experiment/cartridge-ring-014-real-sandbox-tool-frontier",
+      "family": "cartridge-ring",
+      "commit": null
+    },
+    {
+      "ref": "experiment/cartridge-ring-015-conditional-real-test-followups",
+      "family": "cartridge-ring",
+      "commit": null
+    },
+    {
+      "ref": "experiment/cognition001-four-speed-contemplation-20261111",
+      "family": "cognition",
+      "commit": null
+    },
+    {
+      "ref": "experiment/cognition002-understory-freegraph-subconscious-20261111",
+      "family": "cognition",
+      "commit": null
+    },
+    {
+      "ref": "experiment/cognition003-associative-resurfacing-20261111",
+      "family": "cognition",
+      "commit": null
+    },
+    {
+      "ref": "experiment/cognition004-unwritten-analogy-20261111",
+      "family": "cognition",
+      "commit": null
+    },
+    {
+      "ref": "experiment/cognition005-open-world-novelty-gap-20261111",
+      "family": "cognition",
+      "commit": null
+    },
+    {
+      "ref": "experiment/cognition006-novelgym-native-fire-20261112",
+      "family": "cognition",
+      "commit": null
+    },
+    {
+      "ref": "experiment/cognition007-novelgym-20seed-external-gap-20261112",
+      "family": "cognition",
+      "commit": null
+    },
+    {
+      "ref": "experiment/cognition008-native-adaptation-ten-attempts-20261112",
+      "family": "cognition",
+      "commit": null
+    },
+    {
+      "ref": "experiment/cognition009-native-unseen-novelties-20261112",
+      "family": "cognition",
+      "commit": null
+    },
+    {
+      "ref": "experiment/cognition010-live-adaptive-replanner-20261112",
+      "family": "cognition",
+      "commit": null
+    },
+    {
+      "ref": "experiment/collective-001-proof-carrying-answer-weave",
+      "family": "collective",
+      "commit": null
+    },
+    {
+      "ref": "experiment/collective-002-missing-link-question-invention",
+      "family": "collective",
+      "commit": null
+    },
+    {
+      "ref": "experiment/collective-002-three-independent-tranchnodes",
+      "family": "collective",
+      "commit": null
+    },
+    {
+      "ref": "experiment/collective-003-national-treasure-questions",
+      "family": "collective",
+      "commit": null
+    },
+    {
+      "ref": "experiment/collective-004-invent-discriminator-grammar",
+      "family": "collective",
+      "commit": null
+    },
+    {
+      "ref": "experiment/collective-005-primitive-birth-atlas",
+      "family": "collective",
+      "commit": null
+    },
+    {
+      "ref": "experiment/confluence-004-impossibility-aperture-20261110",
+      "family": "confluence",
+      "commit": null
+    },
+    {
+      "ref": "experiment/context-gate-001-20261107",
+      "family": "context-gate",
+      "commit": null
+    },
+    {
+      "ref": "experiment/continuity-reentry-001-20261119",
+      "family": "continuity-reentry",
+      "commit": null
+    },
+    {
+      "ref": "experiment/contract-discovery-001-20261109",
+      "family": "contract-discovery",
+      "commit": null
+    },
+    {
+      "ref": "experiment/contract-frontier-002-20261109",
+      "family": "contract-frontier",
+      "commit": null
+    },
+    {
+      "ref": "experiment/control-flow-growth-001-20261109",
+      "family": "control-flow-growth",
+      "commit": null
+    },
+    {
+      "ref": "experiment/decoder-integrity-001-20261107",
+      "family": "decoder-integrity",
+      "commit": null
+    },
+    {
+      "ref": "experiment/door-foundry-001-capability-composition",
+      "family": "door-foundry",
+      "commit": null
+    },
+    {
+      "ref": "experiment/door-foundry-002-cannon-build-backloop",
+      "family": "door-foundry",
+      "commit": null
+    },
+    {
+      "ref": "experiment/door-foundry-003-graft-born-operator",
+      "family": "door-foundry",
+      "commit": null
+    },
+    {
+      "ref": "experiment/door-foundry-004-self-posed-question-gate",
+      "family": "door-foundry",
+      "commit": null
+    },
+    {
+      "ref": "experiment/door-foundry-005-impossibility-graft",
+      "family": "door-foundry",
+      "commit": null
+    },
+    {
+      "ref": "experiment/door-foundry-006-image-in-imagination",
+      "family": "door-foundry",
+      "commit": null
+    },
+    {
+      "ref": "experiment/door-foundry-006-image-in-imagination-test",
+      "family": "door-foundry",
+      "commit": null
+    },
+    {
+      "ref": "experiment/door-foundry-007-text-visual-cotranslation",
+      "family": "door-foundry",
+      "commit": null
+    },
+    {
+      "ref": "experiment/door-foundry-008-three-way-crossexamination",
+      "family": "door-foundry",
+      "commit": null
+    },
+    {
+      "ref": "experiment/door-foundry-009-active-visual-question",
+      "family": "door-foundry",
+      "commit": null
+    },
+    {
+      "ref": "experiment/door-foundry-010-belief-ledger",
+      "family": "door-foundry",
+      "commit": null
+    },
+    {
+      "ref": "experiment/door-foundry-011-evidence-dependency-frontier",
+      "family": "door-foundry",
+      "commit": null
+    },
+    {
+      "ref": "experiment/door-foundry-012-hidden-source",
+      "family": "door-foundry",
+      "commit": null
+    },
+    {
+      "ref": "experiment/door-foundry-013-missing-world",
+      "family": "door-foundry",
+      "commit": null
+    },
+    {
+      "ref": "experiment/feature-frontier-001-20261109",
+      "family": "feature-frontier",
+      "commit": null
+    },
+    {
+      "ref": "experiment/field-001-generative-fact-world-20261110",
+      "family": "field",
+      "commit": null
+    },
+    {
+      "ref": "experiment/field-002-composed-probes-20261110",
+      "family": "field",
+      "commit": null
+    },
+    {
+      "ref": "experiment/field-003-real-data-aperture-20261110",
+      "family": "field",
+      "commit": null
+    },
+    {
+      "ref": "experiment/field-004-relational-gap-challenge-20261110",
+      "family": "field",
+      "commit": null
+    },
+    {
+      "ref": "experiment/field-004-unsaid-move-20261111",
+      "family": "field",
+      "commit": null
+    },
+    {
+      "ref": "experiment/field-005-relational-question-dividend-20261110",
+      "family": "field",
+      "commit": null
+    },
+    {
+      "ref": "experiment/field-005-visual-thought-20261111",
+      "family": "field",
+      "commit": null
+    },
+    {
+      "ref": "experiment/field-006-counterexample-proof-20261110",
+      "family": "field",
+      "commit": null
+    },
+    {
+      "ref": "experiment/field-006-sketch-is-evidence-20261111",
+      "family": "field",
+      "commit": null
+    },
+    {
+      "ref": "experiment/field-007-independent-source-transfer-20261110",
+      "family": "field",
+      "commit": null
+    },
+    {
+      "ref": "experiment/field-007-ink-before-intent-20261111",
+      "family": "field",
+      "commit": null
+    },
+    {
+      "ref": "experiment/field-008-blanching-frontier-20261110",
+      "family": "field",
+      "commit": null
+    },
+    {
+      "ref": "experiment/field-008-two-eyes-one-source-20261111",
+      "family": "field",
+      "commit": null
+    },
+    {
+      "ref": "experiment/field-009-ratio-first-20261111",
+      "family": "field",
+      "commit": null
+    },
+    {
+      "ref": "experiment/field-010-shared-board-20261111",
+      "family": "field",
+      "commit": null
+    },
+    {
+      "ref": "experiment/field-011-autodraft-board-20261112",
+      "family": "field",
+      "commit": null
+    },
+    {
+      "ref": "experiment/field-012-object-aware-co-sketch-20261112",
+      "family": "field",
+      "commit": null
+    },
+    {
+      "ref": "experiment/field-013-zero-turn-object-aperture-20261112",
+      "family": "field",
+      "commit": null
+    },
+    {
+      "ref": "experiment/field-014-reality-has-depth-20261112",
+      "family": "field",
+      "commit": null
+    },
+    {
+      "ref": "experiment/field-015-two-reconstructions-matter-20261112",
+      "family": "field",
+      "commit": null
+    },
+    {
+      "ref": "experiment/field-016-revise-matter-20261112",
+      "family": "field",
+      "commit": null
+    },
+    {
+      "ref": "experiment/field-017-loop-in-matter-20261112",
+      "family": "field",
+      "commit": null
+    },
+    {
+      "ref": "experiment/field-018-chain-under-test-20261112",
+      "family": "field",
+      "commit": null
+    },
+    {
+      "ref": "experiment/field-019-three-way-geometry-20261112",
+      "family": "field",
+      "commit": null
+    },
+    {
+      "ref": "experiment/fir-001-before-the-arrow",
+      "family": "fir",
+      "commit": null
+    },
+    {
+      "ref": "experiment/fire001-cognitive-combustion",
+      "family": "fire",
+      "commit": null
+    },
+    {
+      "ref": "experiment/fire002-productive-combustion",
+      "family": "fire",
+      "commit": null
+    },
+    {
+      "ref": "experiment/fire003-epistemic-smoke-detector",
+      "family": "fire",
+      "commit": null
+    },
+    {
+      "ref": "experiment/fire004-witness-of-flame",
+      "family": "fire",
+      "commit": null
+    },
+    {
+      "ref": "experiment/fire005-discernment-and-rollback",
+      "family": "fire",
+      "commit": null
+    },
+    {
+      "ref": "experiment/fire006-price-of-revision",
+      "family": "fire",
+      "commit": null
+    },
+    {
+      "ref": "experiment/genius001-architecture-of-discovery",
+      "family": "genius",
+      "commit": null
+    },
+    {
+      "ref": "experiment/genius002-perspective-without-erasure",
+      "family": "genius",
+      "commit": null
+    },
+    {
+      "ref": "experiment/genius003-correctable-perspectives",
+      "family": "genius",
+      "commit": null
+    },
+    {
+      "ref": "experiment/genius004-humility-aperture",
+      "family": "genius",
+      "commit": null
+    },
+    {
+      "ref": "experiment/genius005-evidence-before-revision",
+      "family": "genius",
+      "commit": null
+    },
+    {
+      "ref": "experiment/genius006-discovery-dividend",
+      "family": "genius",
+      "commit": null
+    },
+    {
+      "ref": "experiment/genius007-question-foundry",
+      "family": "genius",
+      "commit": null
+    },
+    {
+      "ref": "experiment/genius008-strange-atlas",
+      "family": "genius",
+      "commit": null
+    },
+    {
+      "ref": "experiment/genius009-two-clock-weave",
+      "family": "genius",
+      "commit": null
+    },
+    {
+      "ref": "experiment/genius010-three-thread-convergence",
+      "family": "genius",
+      "commit": null
+    },
+    {
+      "ref": "experiment/genius011-unsuspected-relation",
+      "family": "genius",
+      "commit": null
+    },
+    {
+      "ref": "experiment/geometry-001-flower-of-life",
+      "family": "geometry",
+      "commit": null
+    },
+    {
+      "ref": "experiment/geometry-002-self-discovered-rules",
+      "family": "geometry",
+      "commit": null
+    },
+    {
+      "ref": "experiment/geometry-003-inventable-constructions",
+      "family": "geometry",
+      "commit": null
+    },
+    {
+      "ref": "experiment/geometry-004-missing-macro",
+      "family": "geometry",
+      "commit": null
+    },
+    {
+      "ref": "experiment/geometry-005-optional-thought-space",
+      "family": "geometry",
+      "commit": null
+    },
+    {
+      "ref": "experiment/geometry-006-temporal-staircase",
+      "family": "geometry",
+      "commit": null
+    },
+    {
+      "ref": "experiment/geometry-007-contextual-imagination",
+      "family": "geometry",
+      "commit": null
+    },
+    {
+      "ref": "experiment/geometry-008-free-graph-frontier",
+      "family": "geometry",
+      "commit": null
+    },
+    {
+      "ref": "experiment/geometry-009-self-questioning-grammar",
+      "family": "geometry",
+      "commit": null
+    },
+    {
+      "ref": "experiment/geometry-010-self-revising-reason-lab",
+      "family": "geometry",
+      "commit": null
+    },
+    {
+      "ref": "experiment/geometry-011-missing-dimension",
+      "family": "geometry",
+      "commit": null
+    },
+    {
+      "ref": "experiment/geometry-012-procedural-instrument-synthesis",
+      "family": "geometry",
+      "commit": null
+    },
+    {
+      "ref": "experiment/geometry-013-self-redesigning-instrument",
+      "family": "geometry",
+      "commit": null
+    },
+    {
+      "ref": "experiment/immune-001-epistemic-virology",
+      "family": "immune",
+      "commit": null
+    },
+    {
+      "ref": "experiment/immune-002-shoulders-of-giants",
+      "family": "immune",
+      "commit": null
+    },
+    {
+      "ref": "experiment/immune-003-external-epistemic-challenge",
+      "family": "immune",
+      "commit": null
+    },
+    {
+      "ref": "experiment/invention-diagnosis-001-20261109",
+      "family": "invention-diagnosis",
+      "commit": null
+    },
+    {
+      "ref": "experiment/language-growth-001-20261109",
+      "family": "language-growth",
+      "commit": null
+    },
+    {
+      "ref": "experiment/legit-001-reason-routing-stranger-gate",
+      "family": "legit",
+      "commit": null
+    },
+    {
+      "ref": "experiment/legit-002-covert-consciousness-stranger",
+      "family": "legit",
+      "commit": null
+    },
+    {
+      "ref": "experiment/legit-003-grammar-of-the-unknown",
+      "family": "legit",
+      "commit": null
+    },
+    {
+      "ref": "experiment/legit-004-question-grammar-induction",
+      "family": "legit",
+      "commit": null
+    },
+    {
+      "ref": "experiment/legit-005-meaning-consequence-frontier",
+      "family": "legit",
+      "commit": null
+    },
+    {
+      "ref": "experiment/legit-006-semantic-adversary",
+      "family": "legit",
+      "commit": null
+    },
+    {
+      "ref": "experiment/legit-007-adversarial-witness-provenance",
+      "family": "legit",
+      "commit": null
+    },
+    {
+      "ref": "experiment/legit-008-proof-carrying-meta-reasoner",
+      "family": "legit",
+      "commit": null
+    },
+    {
+      "ref": "experiment/legit-009-counterexample-cartridge-invention",
+      "family": "legit",
+      "commit": null
+    },
+    {
+      "ref": "experiment/legit-010-self-hosted-reason-composer",
+      "family": "legit",
+      "commit": null
+    },
+    {
+      "ref": "experiment/legit-011-self-rewriting-search-kernel",
+      "family": "legit",
+      "commit": null
+    },
+    {
+      "ref": "experiment/legit-012-certified-search-dag-transformer",
+      "family": "legit",
+      "commit": null
+    },
+    {
+      "ref": "experiment/legit-013-examiner-z3-proven-transform",
+      "family": "legit",
+      "commit": null
+    },
+    {
+      "ref": "experiment/legit-014-benchmark-gated-self-improvement",
+      "family": "legit",
+      "commit": null
+    },
+    {
+      "ref": "experiment/legit-015-compounding-improvement-economy",
+      "family": "legit",
+      "commit": null
+    },
+    {
+      "ref": "experiment/legit-016-empirical-improvement-ledger",
+      "family": "legit",
+      "commit": null
+    },
+    {
+      "ref": "experiment/legit-017-research-productivity-engine",
+      "family": "legit",
+      "commit": null
+    },
+    {
+      "ref": "experiment/legit-018-compositional-capability-discovery",
+      "family": "legit",
+      "commit": null
+    },
+    {
+      "ref": "experiment/legit-019-independent-math-and-compounding-challenge",
+      "family": "legit",
+      "commit": null
+    },
+    {
+      "ref": "experiment/legit-020-aperture-dogram-mathalizer",
+      "family": "legit",
+      "commit": null
+    },
+    {
+      "ref": "experiment/legit-021-aperture-inventor",
+      "family": "legit",
+      "commit": null
+    },
+    {
+      "ref": "experiment/legit-022-atlas-aperture-dividend",
+      "family": "legit",
+      "commit": null
+    },
+    {
+      "ref": "experiment/legit-023-classical-research-repertoire",
+      "family": "legit",
+      "commit": null
+    },
+    {
+      "ref": "experiment/legit-024-method-ecology",
+      "family": "legit",
+      "commit": null
+    },
+    {
+      "ref": "experiment/legit-025-aperture-escape",
+      "family": "legit",
+      "commit": null
+    },
+    {
+      "ref": "experiment/legit-026-method-mirror",
+      "family": "legit",
+      "commit": null
+    },
+    {
+      "ref": "experiment/legit-027-cross-domain-question-transfer",
+      "family": "legit",
+      "commit": null
+    },
+    {
+      "ref": "experiment/legit-028-information-geometry",
+      "family": "legit",
+      "commit": null
+    },
+    {
+      "ref": "experiment/legit-029-shift-aware-research-gate",
+      "family": "legit",
+      "commit": null
+    },
+    {
+      "ref": "experiment/llm001-proof-carrying-branch-compiler-20261112",
+      "family": "llm",
+      "commit": null
+    },
+    {
+      "ref": "experiment/llm002-graph-conditioned-prefix-forks-20261112",
+      "family": "llm",
+      "commit": null
+    },
+    {
+      "ref": "experiment/llm003-error-dividend-openweights-20261112",
+      "family": "llm",
+      "commit": null
+    },
+    {
+      "ref": "experiment/llm004-reason-hypermap-20261112",
+      "family": "llm",
+      "commit": null
+    },
+    {
+      "ref": "experiment/llm005-odyssey-240-reason-chain-20261112",
+      "family": "llm",
+      "commit": null
+    },
+    {
+      "ref": "experiment/llm006-real-weights-odyssey-20261112",
+      "family": "llm",
+      "commit": null
+    },
+    {
+      "ref": "experiment/mathal-001-nunumathal-001-20261107",
+      "family": "mathal",
+      "commit": null
+    },
+    {
+      "ref": "experiment/meta-001-open-collatz-primitive-inquiry",
+      "family": "meta",
+      "commit": null
+    },
+    {
+      "ref": "experiment/meta-002-variable-horizon-ranking-falsifiers",
+      "family": "meta",
+      "commit": null
+    },
+    {
+      "ref": "experiment/meta-003-stateful-ranking-cegis",
+      "family": "meta",
+      "commit": null
+    },
+    {
+      "ref": "experiment/meta-004-two-adic-ghost-nonlocal-rank",
+      "family": "meta",
+      "commit": null
+    },
+    {
+      "ref": "experiment/meta-005-symbolic-infinite-rank-collatz",
+      "family": "meta",
+      "commit": null
+    },
+    {
+      "ref": "experiment/meta-006-branching-infinite-rank",
+      "family": "meta",
+      "commit": null
+    },
+    {
+      "ref": "experiment/meta-007-weighted-branch-grammar-optimizer",
+      "family": "meta",
+      "commit": null
+    },
+    {
+      "ref": "experiment/method-tournament-003-held-cartridge-transfer",
+      "family": "method-tournament",
+      "commit": null
+    },
+    {
+      "ref": "experiment/motif-006-first-question-dogram-probes",
+      "family": "motif",
+      "commit": null
+    },
+    {
+      "ref": "experiment/motif-007-smallest-key",
+      "family": "motif",
+      "commit": null
+    },
+    {
+      "ref": "experiment/next-step-001-20261107",
+      "family": "next-step",
+      "commit": null
+    },
+    {
+      "ref": "experiment/observation-015-posthog-outcome-witness",
+      "family": "observation",
+      "commit": null
+    },
+    {
+      "ref": "experiment/operator-invention-001-20261109",
+      "family": "operator-invention",
+      "commit": null
+    },
+    {
+      "ref": "experiment/org001-throughput-of-help-20261111",
+      "family": "org",
+      "commit": null
+    },
+    {
+      "ref": "experiment/org002-institutional-impasse-20261111",
+      "family": "org",
+      "commit": null
+    },
+    {
+      "ref": "experiment/phi-shark-lucas-001-20261126",
+      "family": "phi-shark-lucas",
+      "commit": null
+    },
+    {
+      "ref": "experiment/provenance-probe-001-20261107",
+      "family": "provenance-probe",
+      "commit": null
+    },
+    {
+      "ref": "experiment/quantum-code-001-20261107",
+      "family": "quantum-code",
+      "commit": null
+    },
+    {
+      "ref": "experiment/quantum-code-002-structural-20261107",
+      "family": "quantum-code",
+      "commit": null
+    },
+    {
+      "ref": "experiment/quantum-code-003-aperture-20261107",
+      "family": "quantum-code",
+      "commit": null
+    },
+    {
+      "ref": "experiment/quantum-code-004-grammar-gardener-20261107",
+      "family": "quantum-code",
+      "commit": null
+    },
+    {
+      "ref": "experiment/quantum-code-005-foreign-worlds-20261107",
+      "family": "quantum-code",
+      "commit": null
+    },
+    {
+      "ref": "experiment/quantum-code-006-symbolic-remix-20261107",
+      "family": "quantum-code",
+      "commit": null
+    },
+    {
+      "ref": "experiment/quantum-code-007-living-action-field-20261107",
+      "family": "quantum-code",
+      "commit": null
+    },
+    {
+      "ref": "experiment/quantum-code-008-affordance-recovery-20261107",
+      "family": "quantum-code",
+      "commit": null
+    },
+    {
+      "ref": "experiment/quantum-code-009-street-sense-20261107",
+      "family": "quantum-code",
+      "commit": null
+    },
+    {
+      "ref": "experiment/quantum-code-010-traction-loop-20261108",
+      "family": "quantum-code",
+      "commit": null
+    },
+    {
+      "ref": "experiment/quantum-code-011-survival-game-replay-20261109",
+      "family": "quantum-code",
+      "commit": null
+    },
+    {
+      "ref": "experiment/quantum-code-012-real-crafter-playthrough-20261109",
+      "family": "quantum-code",
+      "commit": null
+    },
+    {
+      "ref": "experiment/quantum-code-013-human-expert-apprentice-20261109",
+      "family": "quantum-code",
+      "commit": null
+    },
+    {
+      "ref": "experiment/quantum-code-014-stagnation-breaker-20261109",
+      "family": "quantum-code",
+      "commit": null
+    },
+    {
+      "ref": "experiment/quantum-code-015-oscillation-frontier-20261109",
+      "family": "quantum-code",
+      "commit": null
+    },
+    {
+      "ref": "experiment/quantum-code-016-nested-cycles-goal-dividend-20261109",
+      "family": "quantum-code",
+      "commit": null
+    },
+    {
+      "ref": "experiment/quantum-code-017-observed-world-probe-planner-20261109",
+      "family": "quantum-code",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reality-iron-015-weather-witness",
+      "family": "reality-iron",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reality-iron-016-living-watershed",
+      "family": "reality-iron",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reality-iron-017-event-learning",
+      "family": "reality-iron",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reality-iron-018-question-engine",
+      "family": "reality-iron",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reality-iron-019-availability-question",
+      "family": "reality-iron",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reality-iron-020-embodied-inquiry",
+      "family": "reality-iron",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reality-iron-021-question-integrity",
+      "family": "reality-iron",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reality-iron-022-cost-of-knowing",
+      "family": "reality-iron",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reality-iron-023-human-goal-handshake",
+      "family": "reality-iron",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reality-iron-024-examples-and-correction",
+      "family": "reality-iron",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reality-iron-025-composable-examples",
+      "family": "reality-iron",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reality-iron-026-goal-to-local-work",
+      "family": "reality-iron",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reality-iron-027-capability-handoff",
+      "family": "reality-iron",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reason-cartridge-001-teacher-corrections",
+      "family": "reason-cartridge",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reason-cartridge-002-method-distillery",
+      "family": "reason-cartridge",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reason-cartridge-003-foreign-dogram-and-objection",
+      "family": "reason-cartridge",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reason-cartridge-004-self-objecting-reasoner",
+      "family": "reason-cartridge",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reason-cartridge-005-ci-import-fix",
+      "family": "reason-cartridge",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reason-cartridge-005-meta-objection-economy",
+      "family": "reason-cartridge",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reason-cartridge-006-reasoning-commonwealth",
+      "family": "reason-cartridge",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reason-cartridge-007-discovery-market",
+      "family": "reason-cartridge",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reason-cartridge-008-missing-primitive",
+      "family": "reason-cartridge",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reason-cartridge-009-grammar-inventor",
+      "family": "reason-cartridge",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reason-cartridge-010-strange-law",
+      "family": "reason-cartridge",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reason-cartridge-011-impossible-court",
+      "family": "reason-cartridge",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reason-cartridge-012-actual-opinion-excerpts",
+      "family": "reason-cartridge",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reason-cartridge-013-adversarial-reader",
+      "family": "reason-cartridge",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reason-cartridge-014-complete-opinion-retrieval",
+      "family": "reason-cartridge",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reason-cartridge-015-unowned-good",
+      "family": "reason-cartridge",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reason-cartridge-016-good-of-the-other",
+      "family": "reason-cartridge",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reason-cartridge-017-unexpected-other",
+      "family": "reason-cartridge",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reason-cartridge-018-living-concept",
+      "family": "reason-cartridge",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reason-cartridge-019-golden-mirror",
+      "family": "reason-cartridge",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reason-cartridge-020-golden-mirror-learns",
+      "family": "reason-cartridge",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reason-cartridge-021-other-teaches-self",
+      "family": "reason-cartridge",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reason-cartridge-022-unimagined-distinction",
+      "family": "reason-cartridge",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reason-cartridge-023-many-truth-mirror",
+      "family": "reason-cartridge",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reciprocal-001-mutual-apprentice-20261112",
+      "family": "reciprocal",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reciprocal-002-two-doors-20261112",
+      "family": "reciprocal",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reciprocal-003-hypermap-foundry-20261112",
+      "family": "reciprocal",
+      "commit": null
+    },
+    {
+      "ref": "experiment/reciprocal-004-ecosystem-crosswire-20261112",
+      "family": "reciprocal",
+      "commit": null
+    },
+    {
+      "ref": "experiment/self-assembly-001-20261108",
+      "family": "self-assembly",
+      "commit": null
+    },
+    {
+      "ref": "experiment/self-build-001-20261107",
+      "family": "self-build",
+      "commit": null
+    },
+    {
+      "ref": "experiment/self-mirror-001-20261107",
+      "family": "self-mirror",
+      "commit": null
+    },
+    {
+      "ref": "experiment/semantic-adapter-001-20261109",
+      "family": "semantic-adapter",
+      "commit": null
+    },
+    {
+      "ref": "experiment/thought-006-pencil-pen-ledger",
+      "family": "thought",
+      "commit": null
+    },
+    {
+      "ref": "experiment/thought-007-nonfungible-manifestations",
+      "family": "thought",
+      "commit": null
+    },
+    {
+      "ref": "experiment/thought-008-parallel-geometries",
+      "family": "thought",
+      "commit": null
+    },
+    {
+      "ref": "experiment/thought-009-representation-router",
+      "family": "thought",
+      "commit": null
+    },
+    {
+      "ref": "experiment/thought-010-local-interoperability",
+      "family": "thought",
+      "commit": null
+    },
+    {
+      "ref": "experiment/thought-012-cross-lens-inquiry",
+      "family": "thought",
+      "commit": null
+    },
+    {
+      "ref": "experiment/thought-013-self-directed-human-talk",
+      "family": "thought",
+      "commit": null
+    },
+    {
+      "ref": "experiment/thought-014-native-language-selfdev",
+      "family": "thought",
+      "commit": null
+    },
+    {
+      "ref": "experiment/thought-015-model-developer-sandbox",
+      "family": "thought",
+      "commit": null
+    },
+    {
+      "ref": "experiment/thought-016-typed-algorithm-inventor",
+      "family": "thought",
+      "commit": null
+    },
+    {
+      "ref": "experiment/thought-017-nonmonotone-primitive",
+      "family": "thought",
+      "commit": null
+    },
+    {
+      "ref": "experiment/thought-018-model-research-director",
+      "family": "thought",
+      "commit": null
+    },
+    {
+      "ref": "experiment/thought-019-direct-generative-llm",
+      "family": "thought",
+      "commit": null
+    },
+    {
+      "ref": "experiment/thought-020-semantic-development-critic",
+      "family": "thought",
+      "commit": null
+    },
+    {
+      "ref": "experiment/thought-021-counterexample-guided-llm",
+      "family": "thought",
+      "commit": null
+    },
+    {
+      "ref": "experiment/thought-022-classical-llm-synthesis-race",
+      "family": "thought",
+      "commit": null
+    },
+    {
+      "ref": "experiment/thought-023-grammar-gardener",
+      "family": "thought",
+      "commit": null
+    },
+    {
+      "ref": "experiment/thought-024-cross-domain-transfer",
+      "family": "thought",
+      "commit": null
+    },
+    {
+      "ref": "experiment/thought-025-abstraction-discoverer",
+      "family": "thought",
+      "commit": null
+    },
+    {
+      "ref": "experiment/thought-026-stagewise-abstraction",
+      "family": "thought",
+      "commit": null
+    },
+    {
+      "ref": "experiment/thought-027-proof-carrying-fragments",
+      "family": "thought",
+      "commit": null
+    },
+    {
+      "ref": "experiment/thought-028-proof-weave-active-composition",
+      "family": "thought",
+      "commit": null
+    },
+    {
+      "ref": "experiment/thought-029-symbolic-artifact-access",
+      "family": "thought",
+      "commit": null
+    },
+    {
+      "ref": "experiment/thought-030-evidence-router-pidgin",
+      "family": "thought",
+      "commit": null
+    },
+    {
+      "ref": "experiment/thought-031-evidence-relay-compositional-pidgin",
+      "family": "thought",
+      "commit": null
+    },
+    {
+      "ref": "experiment/thought-032-proof-scoped-concept-language",
+      "family": "thought",
+      "commit": null
+    },
+    {
+      "ref": "experiment/three-bet-reframe-trial-20261111",
+      "family": "three-bet-reframe-trial-20261",
+      "commit": null
+    },
+    {
+      "ref": "experiment/void001-missing-middle-seed-mesh-20261111",
+      "family": "void",
+      "commit": null
+    },
+    {
+      "ref": "experiment/void002-crafter-natural-frontier-20261111",
+      "family": "void",
+      "commit": null
+    },
+    {
+      "ref": "experiment/void003-two-run-memory-20261111",
+      "family": "void",
+      "commit": null
+    },
+    {
+      "ref": "experiment/void004-retry-wave-fortress-20261111",
+      "family": "void",
+      "commit": null
+    },
+    {
+      "ref": "experiment/void005-learning-adversary-20261111",
+      "family": "void",
+      "commit": null
+    },
+    {
+      "ref": "experiment/void006-procedural-muscle-memory-20261111",
+      "family": "void",
+      "commit": null
+    },
+    {
+      "ref": "experiment/wake-signal-001-human-agency",
+      "family": "wake-signal",
+      "commit": null
+    },
+    {
+      "ref": "experiment/witness-chain-001-20261107",
+      "family": "witness-chain",
+      "commit": null
+    },
+    {
+      "ref": "experiments/015-multiplex-inquiry-20261105",
+      "family": "experiments",
+      "commit": null
+    },
+    {
+      "ref": "experiments/016-living-forest-20261105",
+      "family": "experiments",
+      "commit": null
+    },
+    {
+      "ref": "experiments/017f-growing-diagnostic-20261105",
+      "family": "017f-growing-diagnostic-20261",
+      "commit": null
+    },
+    {
+      "ref": "experiments/019-memento-native-understory",
+      "family": "experiments",
+      "commit": null
+    },
+    {
+      "ref": "experiments/019f-native-question-planner-20261105",
+      "family": "019f-native-question-planner-20261",
+      "commit": null
+    },
+    {
+      "ref": "experiments/020-instrument-garden-minecraft",
+      "family": "experiments",
+      "commit": null
+    },
+    {
+      "ref": "experiments/020f-planz-omission-20261105",
+      "family": "020f-planz-omission-20261",
+      "commit": null
+    },
+    {
+      "ref": "experiments/021-live-minecraft-epistemic-update",
+      "family": "experiments",
+      "commit": null
+    },
+    {
+      "ref": "experiments/021f-t5-sidecar-chorus-20261105",
+      "family": "021f-t5-sidecar-chorus-20261",
+      "commit": null
+    },
+    {
+      "ref": "experiments/022-minimal-causal-witness",
+      "family": "experiments",
+      "commit": null
+    },
+    {
+      "ref": "experiments/022f-critic-question-loop-20261105",
+      "family": "022f-critic-question-loop-20261",
+      "commit": null
+    },
+    {
+      "ref": "experiments/023-adversarial-method-falsifier",
+      "family": "experiments",
+      "commit": null
+    },
+    {
+      "ref": "experiments/023f-real-t5-critic-trial-20261105",
+      "family": "023f-real-t5-critic-trial-20261",
+      "commit": null
+    },
+    {
+      "ref": "experiments/024f-native-shortlist-t5-rerank-20261105",
+      "family": "024f-native-shortlist-t5-rerank-20261",
+      "commit": null
+    },
+    {
+      "ref": "experiments/025f-t5-job-search-20261105",
+      "family": "025f-t5-job-search-20261",
+      "commit": null
+    },
+    {
+      "ref": "experiments/026f-semantic-question-loop-20261105",
+      "family": "026f-semantic-question-loop-20261",
+      "commit": null
+    },
+    {
+      "ref": "experiments/027f-three-specialist-semantic-20261105",
+      "family": "027f-three-specialist-semantic-20261",
+      "commit": null
+    },
+    {
+      "ref": "feature/reason-spine-001-branch-garden",
+      "family": "reason-spine",
+      "commit": null
+    },
+    {
+      "ref": "feature/reason-spine-002-evidence-council",
+      "family": "reason-spine",
+      "commit": null
+    },
+    {
+      "ref": "integration/confluence-001-coherent-field-20261110",
+      "family": "confluence",
+      "commit": null
+    },
+    {
+      "ref": "integration/confluence-002-native-weave-20261110",
+      "family": "confluence",
+      "commit": null
+    },
+    {
+      "ref": "integration/confluence-003-unfamiliar-worlds-20261110",
+      "family": "confluence",
+      "commit": null
+    },
+    {
+      "ref": "integration/motif-living-forest-mcp-v03",
+      "family": "motif-living-forest-mcp-v",
+      "commit": null
+    },
+    {
+      "ref": "integration/motif-mcp-oauth-hookup-001",
+      "family": "motif-mcp-oauth-hookup",
+      "commit": null
+    },
+    {
+      "ref": "integration/motif-native-spine-readonly-mcp-20261115",
+      "family": "motif-native-spine-readonly-mcp-20261",
+      "commit": null
+    },
+    {
+      "ref": "integration/motif-phone-chatgpt-bridge-001",
+      "family": "motif-phone-chatgpt-bridge",
+      "commit": null
+    },
+    {
+      "ref": "main",
+      "family": "main",
+      "commit": null
+    },
+    {
+      "ref": "navigation/gold-vein-001-branch-garden",
+      "family": "gold-vein",
+      "commit": null
+    },
+    {
+      "ref": "plan/thought-fields-full-stack-20261106",
+      "family": "thought-fields-full-stack-20261",
+      "commit": null
+    },
+    {
+      "ref": "research/003-affordance-frontier",
+      "family": "research",
+      "commit": null
+    },
+    {
+      "ref": "research/004-causal-scars",
+      "family": "research",
+      "commit": null
+    },
+    {
+      "ref": "research/005-birth-of-a-concept",
+      "family": "research",
+      "commit": null
+    },
+    {
+      "ref": "research/006-recursive-capability",
+      "family": "research",
+      "commit": null
+    },
+    {
+      "ref": "research/007-federated-inheritance",
+      "family": "research",
+      "commit": null
+    },
+    {
+      "ref": "research/008-unknown-world",
+      "family": "research",
+      "commit": null
+    },
+    {
+      "ref": "research/009-tree-cartridge-experimenter",
+      "family": "research",
+      "commit": null
+    },
+    {
+      "ref": "research/010-scientist-interventions",
+      "family": "research",
+      "commit": null
+    },
+    {
+      "ref": "research/011-skeptical-scientist",
+      "family": "research",
+      "commit": null
+    },
+    {
+      "ref": "research/012-causal-cartographer",
+      "family": "research",
+      "commit": null
+    },
+    {
+      "ref": "research/013-probabilistic-witness",
+      "family": "research",
+      "commit": null
+    },
+    {
+      "ref": "research/014-organ-gardener-question-box",
+      "family": "research",
+      "commit": null
+    },
+    {
+      "ref": "research/014-witness-of-witnesses",
+      "family": "research",
+      "commit": null
+    },
+    {
+      "ref": "research/015-invented-graft-metaprocedure",
+      "family": "research",
+      "commit": null
+    },
+    {
+      "ref": "research/016-gardener-gardener-metaquestion",
+      "family": "research",
+      "commit": null
+    },
+    {
+      "ref": "research/017-question-before-question",
+      "family": "research",
+      "commit": null
+    },
+    {
+      "ref": "research/018-witness-of-witness",
+      "family": "research",
+      "commit": null
+    },
+    {
+      "ref": "research/019-hidden-common-ancestor",
+      "family": "research",
+      "commit": null
+    },
+    {
+      "ref": "research/020-madd-source-custody-maxhinal",
+      "family": "research",
+      "commit": null
+    },
+    {
+      "ref": "research/021-alex-planz-graft-orchestration",
+      "family": "research",
+      "commit": null
+    },
+    {
+      "ref": "research/022-question-to-capability",
+      "family": "research",
+      "commit": null
+    },
+    {
+      "ref": "research/023-open-question-field",
+      "family": "research",
+      "commit": null
+    },
+    {
+      "ref": "research/026-discovery-of-discovery",
+      "family": "research",
+      "commit": null
+    },
+    {
+      "ref": "research/027-capability-gardener-evaluation",
+      "family": "research",
+      "commit": null
+    },
+    {
+      "ref": "research/028-memory-of-failure",
+      "family": "research",
+      "commit": null
+    },
+    {
+      "ref": "research/field-001-real-world-witness-desk",
+      "family": "field",
+      "commit": null
+    },
+    {
+      "ref": "research/first-real-door-bridge-synthesis",
+      "family": "research",
+      "commit": null
+    },
+    {
+      "ref": "research/inquiry-smallest-key-dogram",
+      "family": "research",
+      "commit": null
+    },
+    {
+      "ref": "research/law-forge-001-20261105",
+      "family": "law-forge",
+      "commit": null
+    },
+    {
+      "ref": "research/law-forge-002-constructor-20261105",
+      "family": "law-forge",
+      "commit": null
+    },
+    {
+      "ref": "research/law-forge-003-operator-foundry-20261105",
+      "family": "law-forge",
+      "commit": null
+    },
+    {
+      "ref": "research/law-forge-004-grammar-breaker-20261105",
+      "family": "law-forge",
+      "commit": null
+    },
+    {
+      "ref": "research/law-forge-005-world-breaker-trinary-20261105",
+      "family": "law-forge",
+      "commit": null
+    },
+    {
+      "ref": "research/law-forge-006-instrument-inventor-20261105",
+      "family": "law-forge",
+      "commit": null
+    },
+    {
+      "ref": "research/law-forge-007-lookup-assimilation-20261105",
+      "family": "law-forge",
+      "commit": null
+    },
+    {
+      "ref": "research/law-forge-008-unknown-world-20261105",
+      "family": "law-forge",
+      "commit": null
+    },
+    {
+      "ref": "research/law-forge-009-stranger-entropy-cartridge-20261105",
+      "family": "law-forge",
+      "commit": null
+    },
+    {
+      "ref": "research/law-forge-010-blind-falsifier-20261105",
+      "family": "law-forge",
+      "commit": null
+    },
+    {
+      "ref": "research/law-forge-011-signed-counterfactual-20261105",
+      "family": "law-forge",
+      "commit": null
+    },
+    {
+      "ref": "research/map-of-maps-001-first-real-weave",
+      "family": "map-of-maps",
+      "commit": null
+    },
+    {
+      "ref": "research/map-of-maps-002-native-inquiry-court",
+      "family": "map-of-maps",
+      "commit": null
+    },
+    {
+      "ref": "research/map-of-maps-003-freegraph-reason-space",
+      "family": "map-of-maps",
+      "commit": null
+    },
+    {
+      "ref": "research/map-of-maps-004-freegraph-investigation-selection",
+      "family": "map-of-maps",
+      "commit": null
+    },
+    {
+      "ref": "research/motif-018-representation-frontier",
+      "family": "motif",
+      "commit": null
+    }
+  ],
+  "note": "Name observation only. Use original discovery.py for exact live SHA passports. Names are not ancestry or proof of capability."
+}
