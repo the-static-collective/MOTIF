@@ -1,0 +1,51 @@
+{
+  "schema": "static.teachme/v1",
+  "repository": "the-static-collective/MOTIF",
+  "purpose": "Source-pinned reasoning and experimental branch discovery; inspection is not execution or admission.",
+  "useme": "docs/BRANCH-SANDBOX-001.md",
+  "capabilities": [
+    {
+      "id": "branch.discover",
+      "summary": "Enumerate remote branch heads as source pointers",
+      "inputs": [
+        "local-git-checkout"
+      ],
+      "outputs": [
+        "branch-pointers"
+      ],
+      "effects": [
+        "read-remote-git-refs"
+      ],
+      "source": "motif/branch_garden.py",
+      "state": "implemented"
+    },
+    {
+      "id": "branch.inspect",
+      "summary": "List and read bounded text from one observed immutable branch revision without checkout",
+      "inputs": [
+        "local-git-checkout",
+        "branch-ref",
+        "optional-source-path"
+      ],
+      "outputs": [
+        "source-inspection"
+      ],
+      "effects": [
+        "read-remote-git-objects",
+        "write-local-fetch-head-and-objects"
+      ],
+      "source": "motif/branch_source.py",
+      "state": "implemented"
+    }
+  ],
+  "neighbors": [
+    {
+      "repository": "the-static-collective/CANNON",
+      "relation": "prospective source-first discovery consumer"
+    },
+    {
+      "repository": "the-static-collective/free-graph",
+      "relation": "historical reasoning trail and investigative proposal candidate"
+    }
+  ]
+}
