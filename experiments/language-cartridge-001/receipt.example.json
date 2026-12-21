@@ -1,0 +1,115 @@
+{
+  "schema": "motif.language-cartridge-trial.v0",
+  "source": "https://www.lua.org/pil/4.3.4.html",
+  "edition": "First edition (Lua 5.0), short excerpt packaged for Book Study",
+  "snapshot_id": "06f91b1f090f0b7c5f314e6a8b733fca8bd2421ebc77bf58beacdf5a8749c545",
+  "cartridge_checksum": "e522999fda1c64163269d8694a35406df80a36be5c832cfbaf3136faa1622154",
+  "target_rule": "Lua numeric for with integer bounds and default step includes its stop if reached",
+  "book_verdict": "SUPPORTED",
+  "runtime": {
+    "status": "MATCH",
+    "command": "texlua",
+    "version": "This is LuaTeX, Version 1.18.0 (TeX Live 2025/dev/Debian)",
+    "predicted": [
+      1,
+      0,
+      3
+    ],
+    "observed": [
+      1,
+      0,
+      3
+    ]
+  },
+  "no_cartridge": {
+    "status": "ABSTAINED"
+  },
+  "with_cartridge": {
+    "status": "RAN",
+    "passed": 6,
+    "total": 6,
+    "cases": [
+      {
+        "id": "later-window",
+        "expected": 2,
+        "actual": 2,
+        "pass": true
+      },
+      {
+        "id": "single-matching",
+        "expected": 1,
+        "actual": 1,
+        "pass": true
+      },
+      {
+        "id": "single-nonmatch",
+        "expected": 0,
+        "actual": 0,
+        "pass": true
+      },
+      {
+        "id": "empty-window",
+        "expected": 0,
+        "actual": 0,
+        "pass": true
+      },
+      {
+        "id": "no-values",
+        "expected": 0,
+        "actual": 0,
+        "pass": true
+      },
+      {
+        "id": "last-slot-only",
+        "expected": 1,
+        "actual": 1,
+        "pass": true
+      }
+    ],
+    "program_sha256": "a899ca32eb7e41202c4263d0e51b9982f1ff65fc2ff51cba26144cea7f1f1d5a"
+  },
+  "exclusive_stop_control": {
+    "status": "RAN",
+    "passed": 3,
+    "total": 6,
+    "cases": [
+      {
+        "id": "later-window",
+        "expected": 2,
+        "actual": 1,
+        "pass": false
+      },
+      {
+        "id": "single-matching",
+        "expected": 1,
+        "actual": 0,
+        "pass": false
+      },
+      {
+        "id": "single-nonmatch",
+        "expected": 0,
+        "actual": 0,
+        "pass": true
+      },
+      {
+        "id": "empty-window",
+        "expected": 0,
+        "actual": 0,
+        "pass": true
+      },
+      {
+        "id": "no-values",
+        "expected": 0,
+        "actual": 0,
+        "pass": true
+      },
+      {
+        "id": "last-slot-only",
+        "expected": 1,
+        "actual": 0,
+        "pass": false
+      }
+    ],
+    "program_sha256": "415734b3bb6c99a2803953702796707652d9f82e1e44a84cad97fea508668cec"
+  }
+}
