@@ -55,3 +55,32 @@ python "$trial" --make-source "$tmp/numeric-for.epub"
 The command prints a comparison receipt and exits nonzero if the target does
 not pass. The native cartridge remains read-only; the optional Lua file is
 produced separately by the fixed emitter, never loaded from an incoming packet.
+
+## Save a rule and revisit the same book
+
+This uses **the exact same EPUB bytes** as the first trial. The first invocation
+of `revisit.py` saves the native packet and the verified receipt for the
+inclusive default-step rule. The next fresh invocation reloads and replays
+that result, then tests one new reviewed hypothesis from the same passage:
+an explicit positive integer step advances by the supplied amount. The new
+program counts matching samples at every Nth row within a selection.
+
+The original rule and receipt remained identical (6/6); the stride-aware
+program passed 6/6 new cases, versus 2/6 for the same program forced to step
+by one. The third visit has no additional reviewed hypothesis and leaves the
+checkpoint untouched. See [the recorded checkpoint](checkpoint.example.json).
+
+From the Workbench checkout, with the EPUB above already created:
+
+```sh
+python -m static_workbench.book_cartridge extract "$tmp/numeric-for.epub" \
+  | python "$(dirname "$trial")/revisit.py" "$tmp/study.json"
+```
+
+Run that same command again to append the stride rule. The checkpoint stores
+source ID, packets and receipts, not book prose. It is a local, single-writer
+pilot: use the same Lua runner to revalidate a saved checkpoint (the runtime
+banner is part of the receipt). Changed source, changed measurements, or
+corrupted state stop without replacing it. Without an installed runtime
+nothing new is saved. Each rule began as a reviewed hypothesis; rereading
+doesn't invent hypotheses or keep learning indefinitely.
