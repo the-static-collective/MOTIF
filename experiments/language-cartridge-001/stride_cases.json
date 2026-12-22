@@ -1,0 +1,8 @@
+[
+  {"id":"odd-slots","rows":[6,99,1,99,6],"start":1,"stop":5,"minimum":6,"step":2,"expected":2},
+  {"id":"offset-origin","rows":[99,6,99,99,1,99,99,6],"start":2,"stop":8,"minimum":6,"step":3,"expected":2},
+  {"id":"stop-not-reached","rows":[0,99,7,99,0,99],"start":1,"stop":6,"minimum":7,"step":2,"expected":1},
+  {"id":"step-wider-than-window","rows":[0,9,99,99],"start":2,"stop":4,"minimum":9,"step":7,"expected":1},
+  {"id":"empty-window","rows":[99,99],"start":2,"stop":1,"minimum":0,"step":3,"expected":0},
+  {"id":"unit-step-compatibility","rows":[0,9,9],"start":1,"stop":3,"minimum":9,"step":1,"expected":2}
+]
